@@ -108,7 +108,7 @@ public class ShieldBreakerManager {
         if (axeSlot == -1) return;
 
         int syncId = player.currentScreenHandler.syncId;
-        int originalSelected = player.getInventory().selectedSlot;
+        int originalSelected = player.getInventory().getSelectedSlot();
         boolean wasSprinting = player.isSprinting();
 
         if (wasSprinting) {
@@ -125,7 +125,7 @@ public class ShieldBreakerManager {
             hotbarSlot = axeSlot;
         }
 
-        player.getInventory().selectedSlot = hotbarSlot;
+        player.getInventory().setSelectedSlot(hotbarSlot);
         player.networkHandler.sendPacket(new UpdateSelectedSlotC2SPacket(hotbarSlot));
 
         // Удар
@@ -136,7 +136,7 @@ public class ShieldBreakerManager {
         if (axeSlot >= 9) {
             im.clickSlot(syncId, axeSlot, hotbarSlot, SlotActionType.SWAP, player);
         }
-        player.getInventory().selectedSlot = originalSelected;
+        player.getInventory().setSelectedSlot(originalSelected);
         player.networkHandler.sendPacket(new UpdateSelectedSlotC2SPacket(originalSelected));
 
         if (wasSprinting) {
