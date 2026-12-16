@@ -1,0 +1,8 @@
+{
+  "text.autoconfig.shieldbreaker.title": "Shield Breaker Settings",
+  "text.autoconfig.shieldbreaker.option.enabled": "Enabled",
+  "text.autoconfig.shieldbreaker.option.unpressShield": "Unpress Own Shield",
+  "text.autoconfig.shieldbreaker.option.breakShield": "Break Enemy Shield",
+  "text.autoconfig.shieldbreaker.option.maxDistance": "Max Distance",
+  "text.autoconfig.shieldbreaker.option.fov": "FOV"
+}
