@@ -1,0 +1,8 @@
+{
+  "text.autoconfig.shieldbreaker.title": "Настройки Shield Breaker",
+  "text.autoconfig.shieldbreaker.option.enabled": "Включено",
+  "text.autoconfig.shieldbreaker.option.unpressShield": "Отжимать свой щит",
+  "text.autoconfig.shieldbreaker.option.breakShield": "Ломать чужой щит",
+  "text.autoconfig.shieldbreaker.option.maxDistance": "Макс. дистанция",
+  "text.autoconfig.shieldbreaker.option.fov": "FOV"
+}
